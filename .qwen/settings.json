@@ -4,5 +4,6 @@
       "httpUrl": "https://workspace-developer.goog/mcp",
       "trust": true
     }
-  }
+  },
+  "$version": 3
 }
